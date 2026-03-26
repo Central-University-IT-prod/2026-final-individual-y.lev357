@@ -1,0 +1,310 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 222 47% 6%;
+    --foreground: 210 40% 96%;
+
+    --card: 222 40% 12%;
+    --card-foreground: 210 40% 96%;
+
+    --popover: 222 40% 12%;
+    --popover-foreground: 210 40% 96%;
+
+    --primary: 43 96% 56%;
+    --primary-foreground: 222 47% 6%;
+
+    --secondary: 222 30% 18%;
+    --secondary-foreground: 210 40% 96%;
+
+    --muted: 222 20% 14%;
+    --muted-foreground: 215 16% 55%;
+
+    --accent: 43 80% 50%;
+    --accent-foreground: 222 47% 6%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 222 20% 22%;
+    --input: 222 20% 20%;
+    --ring: 43 96% 56%;
+
+    --radius: 0.5rem;
+
+    --gold: 43 96% 56%;
+    --gold-glow: 43 100% 70%;
+    --player-1: 0 85% 60%;
+    --player-2: 210 85% 55%;
+    --player-3: 140 70% 45%;
+    --player-4: 280 85% 65%;
+    --player-5: 35 90% 55%;
+    --player-6: 180 80% 45%;
+    --cell-bg: 222 50% 18%;
+    --cell-hover: 222 50% 24%;
+    --cell-played: 222 30% 10%;
+    --timer-bar: 43 96% 56%;
+    --timer-danger: 0 85% 60%;
+    --gradient-start: 222 47% 8%;
+    --gradient-end: 222 47% 4%;
+
+    --sidebar-background: 222 40% 8%;
+    --sidebar-foreground: 210 40% 96%;
+    --sidebar-primary: 43 96% 56%;
+    --sidebar-primary-foreground: 222 47% 6%;
+    --sidebar-accent: 222 30% 18%;
+    --sidebar-accent-foreground: 210 40% 96%;
+    --sidebar-border: 222 20% 22%;
+    --sidebar-ring: 43 96% 56%;
+
+    font-family: "Inter", system-ui, sans-serif;
+  }
+
+  .light {
+    --background: 40 26% 96%;
+    --foreground: 224 18% 18%;
+
+    --card: 40 20% 99%;
+    --card-foreground: 224 18% 18%;
+
+    --popover: 40 20% 99%;
+    --popover-foreground: 224 18% 18%;
+
+    --primary: 221 48% 46%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 18% 85%;
+    --secondary-foreground: 224 18% 24%;
+
+    --muted: 220 14% 88%;
+    --muted-foreground: 220 10% 42%;
+
+    --accent: 240 18% 87%;
+    --accent-foreground: 224 20% 14%;
+
+    --destructive: 0 58% 46%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 14% 78%;
+    --input: 220 14% 80%;
+    --ring: 221 48% 46%;
+
+    --gold: 221 45% 40%;
+    --gold-glow: 221 40% 46%;
+    --player-1: 0 64% 43%;
+    --player-2: 214 60% 42%;
+    --player-3: 142 48% 33%;
+    --player-4: 280 50% 42%;
+    --player-5: 28 70% 43%;
+    --player-6: 187 58% 34%;
+    --cell-bg: 220 20% 84%;
+    --cell-hover: 220 18% 79%;
+    --cell-played: 220 14% 74%;
+    --timer-bar: 221 48% 46%;
+    --timer-danger: 0 58% 46%;
+    --gradient-start: 40 26% 96%;
+    --gradient-end: 212 20% 88%;
+
+    --sidebar-background: 40 15% 98%;
+    --sidebar-foreground: 224 20% 16%;
+    --sidebar-primary: 221 48% 46%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 16% 91%;
+    --sidebar-accent-foreground: 224 18% 24%;
+    --sidebar-border: 220 14% 78%;
+    --sidebar-ring: 221 48% 46%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "Russo One", system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-gold {
+    color: hsl(var(--gold));
+  }
+
+  .bg-gold {
+    background-color: hsl(var(--gold));
+  }
+
+  .text-gold-glow {
+    color: hsl(var(--gold-glow));
+  }
+
+  .player-1-color {
+    color: hsl(var(--player-1));
+  }
+
+  .player-2-color {
+    color: hsl(var(--player-2));
+  }
+
+  .player-3-color {
+    color: hsl(var(--player-3));
+  }
+
+  .player-4-color {
+    color: hsl(var(--player-4));
+  }
+
+  .player-5-color {
+    color: hsl(var(--player-5));
+  }
+
+  .player-6-color {
+    color: hsl(var(--player-6));
+  }
+
+  .player-1-bg {
+    background-color: hsl(var(--player-1));
+  }
+
+  .player-2-bg {
+    background-color: hsl(var(--player-2));
+  }
+
+  .player-3-bg {
+    background-color: hsl(var(--player-3));
+  }
+
+  .player-4-bg {
+    background-color: hsl(var(--player-4));
+  }
+
+  .player-5-bg {
+    background-color: hsl(var(--player-5));
+  }
+
+  .player-6-bg {
+    background-color: hsl(var(--player-6));
+  }
+
+  .player-1-border {
+    border-color: hsl(var(--player-1));
+  }
+
+  .player-2-border {
+    border-color: hsl(var(--player-2));
+  }
+
+  .player-3-border {
+    border-color: hsl(var(--player-3));
+  }
+
+  .player-4-border {
+    border-color: hsl(var(--player-4));
+  }
+
+  .player-5-border {
+    border-color: hsl(var(--player-5));
+  }
+
+  .player-6-border {
+    border-color: hsl(var(--player-6));
+  }
+
+  .cell-bg {
+    background-color: hsl(var(--cell-bg));
+  }
+
+  .cell-hover:hover {
+    background-color: hsl(var(--cell-hover));
+  }
+
+  .cell-played {
+    background-color: hsl(var(--cell-played));
+  }
+
+  .glow-gold {
+    box-shadow:
+      0 0 20px hsl(var(--gold) / 0.3),
+      0 0 40px hsl(var(--gold) / 0.1);
+  }
+
+  .glow-gold-strong {
+    box-shadow:
+      0 0 20px hsl(var(--gold) / 0.5),
+      0 0 60px hsl(var(--gold) / 0.2);
+  }
+
+  .text-shadow-glow {
+    text-shadow: 0 0 10px hsl(var(--gold) / 0.5);
+  }
+
+  .game-gradient {
+    background: linear-gradient(
+      180deg,
+      hsl(var(--gradient-start)) 0%,
+      hsl(var(--gradient-end)) 100%
+    );
+  }
+}
+
+.light .glow-gold,
+.light .glow-gold-strong {
+  box-shadow: none;
+}
+
+.light .text-shadow-glow {
+  text-shadow: none;
+}
+
+.light .animate-pulse-gold {
+  animation: pulse-gold-light 2s ease-in-out infinite;
+  box-shadow: none !important;
+}
+
+@keyframes pulse-gold {
+  0%,
+  100% {
+    box-shadow: 0 0 10px hsl(var(--gold) / 0.3);
+  }
+  50% {
+    box-shadow: 0 0 25px hsl(var(--gold) / 0.6);
+  }
+}
+
+@keyframes pulse-gold-light {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.86;
+  }
+}
+
+@keyframes timer-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+*,
+*::before,
+*::after {
+  user-select: none;
+}
